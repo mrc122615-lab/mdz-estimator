@@ -6,7 +6,7 @@
 //   Thermography .......... $150 fixed per job
 //   Thermography Report ... $75 fixed per job
 //   Drone ................. $75 fixed per job
-//   Social Media Mgmt ..... $250 fixed per job
+//   Social Media Mgmt ..... $300 fixed per job
 //   Other ................. $15 per hour
 // ============================================================
 
@@ -15,7 +15,7 @@ const JOB_TYPES = {
   thermography_report: { label: 'Thermography Report', kind: 'fixed',  rate: 75,  icon: '📄', color: '#8b5cf6' },
   drone:               { label: 'Drone',               kind: 'fixed',  rate: 75, icon: '🚁', color: '#0ea5e9' },
   // key kept as instagram_post so entries saved under the old name carry over
-  instagram_post:      { label: 'Social Media Management', kind: 'fixed', rate: 250, icon: '📱', color: '#ec4899' },
+  instagram_post:      { label: 'Social Media Management', kind: 'fixed', rate: 300, icon: '📱', color: '#ec4899' },
   other:               { label: 'Other (hourly)',      kind: 'hourly', rate: 15, icon: '⏱️', color: '#10b981' }
 };
 
